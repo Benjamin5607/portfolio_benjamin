@@ -36,8 +36,9 @@ Edit `profile.js` for LinkedIn profile data and `projects.js` for project entrie
 
 ## Zerro AI sync (2026-09)
 
-Flagship project copy tracks [zero_ai](https://github.com/Benjamin5607/zero_ai) v0.2.10+:
+Flagship project copy tracks [zero_ai](https://github.com/Benjamin5607/zero_ai) v0.2.12:
 
-- NVIDIA NIM default: `deepseek-ai/deepseek-v4-flash-0731` (EOL `meta/llama-3.3-70b-instruct` → 410)
+- NVIDIA NIM default: `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning` (EOL ids rewrite + live-catalog self-heal)
+- CLI automation: diagnose → change strategy → retry within budget; stall on repeated fingerprints
 - Ops Admin: https://zerroai.space/ops (no separate `zerro_ai_admin` repo)
 - Competitive P0–P3 MVP: [COMPETITIVE_ROADMAP.md](https://github.com/Benjamin5607/zero_ai/blob/main/docs/COMPETITIVE_ROADMAP.md)

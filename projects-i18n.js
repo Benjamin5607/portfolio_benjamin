@@ -30,15 +30,15 @@ const PROJECT_I18N = {
   },
   zerro_ai_landing: {
     desc: {
-      en: "Zerro AI — Workspace OS + Dev Studio. Web IDE, Windows desktop, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM deepseek-v4-flash default (llama-3.3-70b EOL/410), P0–P3 MVP.",
-      ko: "Zerro AI — Workspace OS + Dev Studio. 웹 IDE, Windows 데스크톱, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM deepseek-v4-flash 기본 (llama-3.3-70b EOL/410), P0–P3 MVP.",
-      zh: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows 桌面、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 默认 deepseek-v4-flash（llama-3.3-70b EOL/410）、P0–P3 MVP。",
-      ja: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows デスクトップ、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 既定 deepseek-v4-flash（llama-3.3-70b EOL/410）、P0–P3 MVP。",
+      en: "Zerro AI — Workspace OS + Dev Studio. Web IDE, Windows desktop, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni default with live-catalog self-heal, CLI diagnose-and-recover automation, P0–P3 MVP.",
+      ko: "Zerro AI — Workspace OS + Dev Studio. 웹 IDE, Windows 데스크톱, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni 기본 + 라이브 카탈로그 자가 수리, CLI 원인분석 복구 자동화, P0–P3 MVP.",
+      zh: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows 桌面、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 默认 nano-omni 与在线目录自愈、CLI 诊断恢复自动化、P0–P3 MVP。",
+      ja: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows デスクトップ、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 既定 nano-omni とライブカタログ自己修復、CLI 診断リカバリ自動化、P0–P3 MVP。",
     },
     stackDetail: {
       en: [
         "Dev Studio — agent-first pastel-mint IDE (web + Electron desktop)",
-        "NVIDIA NIM default deepseek-ai/deepseek-v4-flash-0731 (EOL llama-3.3-70b → 410 failover)",
+        "NVIDIA NIM default nvidia/nemotron-3-nano-omni-30b-a3b-reasoning (EOL ids rewrite + live catalog heal)",
         "Swarm Engine — Auto failover / MAX · smoke:nvidia / smoke:full",
         "Legal Research + Localization plugin workstations · Ops Admin /ops",
         "Competitive P0–P3 MVP · Supabase RAG · MCP-ready tool hub",
@@ -46,7 +46,7 @@ const PROJECT_I18N = {
       ],
       ko: [
         "Dev Studio — 에이전트 중심 파스텔 민트 IDE (웹 + Electron 데스크톱)",
-        "NVIDIA NIM 기본 deepseek-ai/deepseek-v4-flash-0731 (EOL llama-3.3-70b → 410 페일오버)",
+        "NVIDIA NIM 기본 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning (EOL ID 재작성 + 라이브 카탈로그 수리)",
         "Swarm Engine — Auto 폴백 / MAX · smoke:nvidia / smoke:full",
         "Legal Research + Localization 플러그인 · Ops Admin /ops",
         "Competitive P0–P3 MVP · Supabase RAG · MCP 도구 허브",
@@ -54,7 +54,7 @@ const PROJECT_I18N = {
       ],
       zh: [
         "Dev Studio — Agent 优先粉彩薄荷绿 IDE（Web + Electron）",
-        "NVIDIA NIM 默认 deepseek-ai/deepseek-v4-flash-0731（EOL llama-3.3-70b → 410 故障转移）",
+        "NVIDIA NIM 默认 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning（EOL ID 重写 + 在线目录自愈）",
         "Swarm Engine — Auto 故障转移 / MAX · smoke:nvidia / smoke:full",
         "Legal Research + Localization 插件工作站 · Ops Admin /ops",
         "Competitive P0–P3 MVP · Supabase RAG · MCP 工具中心",
@@ -62,7 +62,7 @@ const PROJECT_I18N = {
       ],
       ja: [
         "Dev Studio — エージェント中心パステルミント IDE（Web + Electron）",
-        "NVIDIA NIM 既定 deepseek-ai/deepseek-v4-flash-0731（EOL llama-3.3-70b → 410 フェイルオーバー）",
+        "NVIDIA NIM 既定 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning（EOL ID 書き換え + ライブカタログ修復）",
         "Swarm Engine — Auto フェイルオーバー / MAX · smoke:nvidia / smoke:full",
         "Legal Research + Localization プラグイン · Ops Admin /ops",
         "Competitive P0–P3 MVP · Supabase RAG · MCP ツールハブ",

@@ -64,7 +64,7 @@ const PROJECTS = [
     name: "zerro_ai_landing",
     title: "Zerro AI OS",
     description:
-      "Zerro AI — Workspace OS + Dev Studio. Web IDE (zerroai.space), Windows desktop, Swarm Engine, Legal/L10n plugins, Ops (/ops), NVIDIA NIM default deepseek-v4-flash (llama-3.3-70b EOL/410), P0–P3 competitive MVP.",
+      "Zerro AI — Workspace OS + Dev Studio. Web IDE (zerroai.space), Windows desktop, Swarm Engine, Legal/L10n plugins, Ops (/ops), NVIDIA NIM default nvidia/nemotron-3-nano-omni-30b-a3b-reasoning with live-catalog self-heal, CLI diagnose-and-recover automation, P0–P3 competitive MVP.",
     stack: ["Next.js", "Electron", "TypeScript", "NVIDIA NIM", "Supabase", "Swarm"],
     lab: "production",
     featured: true,
