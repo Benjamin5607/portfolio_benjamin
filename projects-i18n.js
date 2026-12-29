@@ -30,10 +30,10 @@ const PROJECT_I18N = {
   },
   zerro_ai_landing: {
     desc: {
-      en: "Zerro AI — Workspace OS + Dev Studio. Web IDE, Windows desktop, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni default with live-catalog self-heal, CLI diagnose-and-recover automation, P0–P3 MVP.",
-      ko: "Zerro AI — Workspace OS + Dev Studio. 웹 IDE, Windows 데스크톱, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni 기본 + 라이브 카탈로그 자가 수리, CLI 원인분석 복구 자동화, P0–P3 MVP.",
-      zh: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows 桌面、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 默认 nano-omni 与在线目录自愈、CLI 诊断恢复自动化、P0–P3 MVP。",
-      ja: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows デスクトップ、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 既定 nano-omni とライブカタログ自己修復、CLI 診断リカバリ自動化、P0–P3 MVP。",
+      en: "Zerro AI — Workspace OS + Dev Studio. Web IDE, Windows desktop, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni default with live-catalog self-heal, CLI diagnose-and-recover automation, Dev Studio work environment, runnable API Hub, SDK 0.1.9.",
+      ko: "Zerro AI — Workspace OS + Dev Studio. 웹 IDE, Windows 데스크톱, Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni 기본 + 라이브 카탈로그 자가 수리, CLI 원인분석 복구 자동화, Dev Studio 작업 환경, 실행 가능한 API Hub, SDK 0.1.9.",
+      zh: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows 桌面、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 默认 nano-omni 与在线目录自愈、CLI 诊断恢复自动化、Dev Studio 工作环境、可运行 API Hub、SDK 0.1.9。",
+      ja: "Zerro AI — Workspace OS + Dev Studio。Web IDE、Windows デスクトップ、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM 既定 nano-omni とライブカタログ自己修復、CLI 診断リカバリ自動化、Dev Studio 作業環境、実行可能な API Hub、SDK 0.1.9。",
     },
     stackDetail: {
       en: [
