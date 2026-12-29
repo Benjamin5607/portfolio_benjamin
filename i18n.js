@@ -458,7 +458,7 @@ const AI_SKILLS_I18N = {
     {
       group: "Agentic AI & 멀티에이전트 오케스트레이션",
       items: [
-        "Zerro AI — Dev Studio (웹 + Windows), Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni + 라이브 카탈로그 수리, CLI 원인분석 복구, P0–P3 MVP",
+        "Zerro AI — Dev Studio (웹 + Windows), Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni + 라이브 카탈로그 수리, CLI 원인분석 복구, 작업 환경, SDK 0.1.9",
         "Jekyll & Hyde — 독립 belief state 듀얼 페르소나 LLM 에이전트",
         "Agent Mina — Discord & 도구 훅 Lobster 멀티에이전트 채팅 센터",
         "LangChain · LangGraph · MCP (Model Context Protocol)",
@@ -496,7 +496,7 @@ const AI_SKILLS_I18N = {
     {
       group: "Agentic AI 与多 Agent 编排",
       items: [
-        "Zerro AI — Dev Studio（Web + Windows）、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM nano-omni + 在线目录自愈、CLI 诊断恢复、P0–P3 MVP",
+        "Zerro AI — Dev Studio（Web + Windows）、Swarm、Legal/L10n、Ops (/ops)、NVIDIA NIM nano-omni + 在线目录自愈、CLI 诊断恢复、工作环境、SDK 0.1.9",
         "Jekyll & Hyde — 独立 belief state 双人格 LLM Agent",
         "Agent Mina — Discord 与工具钩子的 Lobster 多 Agent 聊天中心",
         "LangChain · LangGraph · MCP (Model Context Protocol)",
@@ -534,7 +534,7 @@ const AI_SKILLS_I18N = {
     {
       group: "Agentic AI & マルチエージェントオーケストレーション",
       items: [
-        "Zerro AI — Dev Studio（Web + Windows）、Swarm、Legal/L10n、Ops (/ops）、NVIDIA NIM nano-omni + ライブカタログ修復、CLI 診断リカバリ、P0–P3 MVP",
+        "Zerro AI — Dev Studio（Web + Windows）、Swarm、Legal/L10n、Ops (/ops）、NVIDIA NIM nano-omni + ライブカタログ修復、CLI 診断リカバリ、作業環境、SDK 0.1.9",
         "Jekyll & Hyde — 独立 belief state デュアルペルソナ LLM エージェント",
         "Agent Mina — Discord & ツールフック Lobster マルチエージェントチャット",
         "LangChain · LangGraph · MCP (Model Context Protocol)",

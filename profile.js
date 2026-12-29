@@ -32,7 +32,7 @@ const LINKEDIN_EN = {
     {
       group: "Agentic AI & Multi-Agent Orchestration",
       items: [
-        "Zerro AI — Dev Studio (web + Windows), Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni + live catalog heal, CLI diagnose-and-recover, P0–P3 MVP",
+        "Zerro AI — Dev Studio (web + Windows), Swarm, Legal/L10n, Ops (/ops), NVIDIA NIM nano-omni + live catalog heal, CLI diagnose-and-recover, work environment, SDK 0.1.9",
         "Jekyll & Hyde — Dual-persona LLM agents with independent belief states",
         "Agent Mina — Lobster multi-agent chat center with Discord & tool hooks",
         "LangChain · LangGraph · MCP (Model Context Protocol)",
