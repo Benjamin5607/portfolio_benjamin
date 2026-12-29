@@ -336,6 +336,64 @@ const PROJECT_I18N = {
       ja: "Groq vision 食品画像キャプション。structured_restaurant_data.json 出力。",
     },
   },
+  Daedongyeojido: {
+    desc: {
+      en: "K-Travel auto-curation web — Next.js, Playwright scraper, Gemini i18n pipeline.",
+      ko: "K-Travel 자동 큐레이션 웹 — Next.js, Playwright 스크래퍼, Gemini i18n 파이프라인.",
+      zh: "K-Travel 自动策展网站 — Next.js、Playwright 爬虫、Gemini 多语言流水线。",
+      ja: "K-Travel 自動キュレーション Web — Next.js、Playwright スクレイパー、Gemini i18n パイプライン。",
+    },
+    stackDetail: {
+      en: ["Next.js K-Travel curation app", "Playwright data collection", "Gemini multilingual pipeline", "Live demo on Vercel"],
+      ko: ["Next.js K-Travel 큐레이션 앱", "Playwright 데이터 수집", "Gemini 다국어 파이프라인", "Vercel 라이브 데모"],
+      zh: ["Next.js K-Travel 策展应用", "Playwright 数据采集", "Gemini 多语言流水线", "Vercel 在线演示"],
+      ja: ["Next.js K-Travel キュレーションアプリ", "Playwright データ収集", "Gemini 多言語パイプライン", "Vercel ライブデモ"],
+    },
+  },
+  "ai-music-producer": {
+    desc: {
+      en: "Zero-cost AI music planning studio with producer, lyricist, and MR director personas.",
+      ko: "프로듀서·작사가·MR 감독 페르소나의 0코스트 AI 음악 기획 스튜디오.",
+      zh: "制作人、作词、MR 导演三人设的零成本 AI 音乐策划工作室。",
+      ja: "プロデューサー・作詞・MR 監督ペルソナのゼロコスト AI 音楽企画スタジオ。",
+    },
+    stackDetail: {
+      en: ["3 agent personas: producer, lyricist, MR director", "Copy-ready prompts for ChatGPT, Claude, Gemini, Suno/Udio", "localStorage project save and JSON export", "GitHub Pages live studio"],
+      ko: ["프로듀서·작사가·MR 감독 3인 에이전트", "ChatGPT·Claude·Gemini·Suno/Udio용 실전 프롬프트", "localStorage 저장 + JSON 내보내기", "GitHub Pages 라이브 스튜디오"],
+      zh: ["制作人、作词、MR 导演三人设", "面向 ChatGPT、Claude、Gemini、Suno/Udio 的可复制提示", "localStorage 保存与 JSON 导出", "GitHub Pages 在线工作室"],
+      ja: ["プロデューサー・作詞・MR 監督の3エージェント", "ChatGPT・Claude・Gemini・Suno/Udio 向け実用プロンプト", "localStorage 保存と JSON 書き出し", "GitHub Pages ライブスタジオ"],
+    },
+  },
+  project_mcp: {
+    desc: {
+      en: "RAG case bank for Cisco public AI and security architectures, drafting RACI, WBS, and risk plans.",
+      ko: "Cisco 공개 AI·보안 아키텍처를 PM 관점으로 검색하고 RACI, WBS, 리스크 계획을 초안하는 RAG 케이스 뱅크.",
+      zh: "以项目管理视角检索 Cisco 公开 AI 与安全架构，并起草 RACI、WBS 与风险计划的 RAG 案例库。",
+      ja: "Cisco 公開の AI・セキュリティ構成を PM 視点で検索し、RACI・WBS・リスク計画を起草する RAG ケースバンク。",
+    },
+    stackDetail: {
+      en: ["Next.js case library, ask, compare, one-pager", "Supabase pgvector + local index", "PMI process groups and knowledge areas", "Live demo on Vercel"],
+      ko: ["Next.js 케이스 라이브러리, ask, compare, one-pager", "Supabase pgvector + 로컬 인덱스", "PMI 프로세스 그룹과 지식 영역", "Vercel 라이브 데모"],
+      zh: ["Next.js 案例库、提问、对比、一页纸", "Supabase pgvector 与本地索引", "PMI 过程组与知识领域", "Vercel 在线演示"],
+      ja: ["Next.js ケースライブラリ、ask、compare、one-pager", "Supabase pgvector とローカル索引", "PMI プロセス群と知識エリア", "Vercel ライブデモ"],
+    },
+  },
+  zerro_l10n: {
+    desc: {
+      en: "Zerro AI Localization TMS — AI-native CAT with catalog, TM, glossary, and QA.",
+      ko: "Zerro AI 로컬라이제이션 TMS — 카탈로그, TM, 용어집, QA를 갖춘 AI-native CAT.",
+      zh: "Zerro AI 本地化 TMS — 含目录、翻译记忆、术语库与质检的 AI 原生 CAT。",
+      ja: "Zerro AI ローカライズ TMS — カタログ、TM、用語集、QA を備えた AI ネイティブ CAT。",
+    },
+  },
+  "bigtech-rotk-ai-romance": {
+    desc: {
+      en: "IT BigTech PM strategy simulator. Vite + React, Vercel-ready.",
+      ko: "IT 빅테크 PM 전략 시뮬레이터. Vite + React, Vercel 배포.",
+      zh: "IT 大厂 PM 战略模拟器。Vite + React，可部署于 Vercel。",
+      ja: "IT ビッグテック PM 戦略シミュレーター。Vite + React、Vercel 対応。",
+    },
+  },
 };
 
 function getProjectDesc(name, lang) {

@@ -8,8 +8,8 @@ const LABS = {
   },
   viral: {
     icon: "✨",
-    flagship: "country_janggi",
-    flagshipTitle: "Country Janggi",
+    flagship: "Daedongyeojido",
+    flagshipTitle: "Daedongyeojido",
   },
   research: {
     icon: "🔬",
@@ -22,11 +22,11 @@ const LAB_ORDER = ["production", "viral", "research"];
 
 const FEATURED_ORDER = [
   "zerro_ai_landing",
-  "country_janggi",
+  "Daedongyeojido",
   "model_JekyllHyde",
   "emily_pantheon",
-  "global-risk-war-room",
-  "ai_agent_emily",
+  "project_mcp",
+  "ai-music-producer",
 ];
 
 function getFeaturedProjects() {
@@ -61,6 +61,25 @@ const PROJECTS = [
     url: `${GITHUB_BASE}/Sereme_Hypatia`,
   },
   {
+    name: "project_mcp",
+    title: "AI & Tech Solution Case Bank",
+    description: "RAG case bank that searches Cisco public AI and security architectures through a PM frame, then drafts RACI, WBS, and risk plans.",
+    stack: ["Next.js", "Supabase", "pgvector", "RAG", "PLpgSQL"],
+    lab: "production",
+    featured: true,
+    url: `${GITHUB_BASE}/project_mcp`,
+    external: "https://project-mcp.vercel.app",
+  },
+  {
+    name: "zerro_l10n",
+    title: "Zerro Localization TMS",
+    description: "Zerro AI Localization TMS — AI-native CAT with catalog, TM, glossary, and QA, shipped as a ZeroAI plugin.",
+    stack: ["TypeScript", "CAT", "TMS", "Zerro AI"],
+    lab: "production",
+    url: `${GITHUB_BASE}/zerro_l10n`,
+    external: "https://zerro-localization.vercel.app",
+  },
+  {
     name: "zerro_ai_landing",
     title: "Zerro AI OS",
     description:
@@ -78,6 +97,35 @@ const PROJECTS = [
     stack: ["TypeScript", "React 18", "Vite 6", "Leaflet", "ISS API"],
     lab: "viral",
     url: `${GITHUB_BASE}/space_manger`,
+  },
+  {
+    name: "Daedongyeojido",
+    title: "Daedongyeojido",
+    description: "K-Travel auto-curation web — Next.js, Playwright scraper, Gemini i18n pipeline.",
+    stack: ["TypeScript", "Next.js", "Playwright", "Gemini"],
+    lab: "viral",
+    featured: true,
+    url: `${GITHUB_BASE}/Daedongyeojido`,
+    external: "https://daedongyeojido-nine.vercel.app",
+  },
+  {
+    name: "ai-music-producer",
+    title: "AI Music Producer",
+    description: "Zero-cost AI music planning studio with producer, lyricist, and MR director personas for ChatGPT, Claude, Gemini, and Suno/Udio.",
+    stack: ["TypeScript", "GitHub Pages", "Suno", "Udio"],
+    lab: "viral",
+    featured: true,
+    url: `${GITHUB_BASE}/ai-music-producer`,
+    external: "https://benjamin5607.github.io/ai-music-producer/",
+  },
+  {
+    name: "bigtech-rotk-ai-romance",
+    title: "BigTech ROTK: AI Romance",
+    description: "IT BigTech PM strategy simulator. Vite + React, Vercel-ready.",
+    stack: ["TypeScript", "React", "Vite"],
+    lab: "viral",
+    url: `${GITHUB_BASE}/bigtech-rotk-ai-romance`,
+    external: "https://bigtech-rotk-ai-romance.vercel.app",
   },
   {
     name: "country_janggi",

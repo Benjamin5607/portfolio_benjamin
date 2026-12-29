@@ -7,11 +7,11 @@ const I18N = {
     meta: {
       title: "Wonbin Shim | Portfolio",
       description:
-        "Wonbin Shim — Partner Program Manager @ ByteDance | Trust & Safety · Partner Programs · Platform/Search/AI-Data Support (APAC & Global)",
+        "Wonbin Shim — CX Project Manager (AI & Tech Solution) @ Cisco | Previously Partner Program Manager @ ByteDance Trust & Safety",
     },
     nav: { about: "About", skills: "Skills", featured: "Featured", lab: "Eccentric Lab", experience: "Experience", contact: "Contact", menu: "Open menu", language: "Language" },
     hero: {
-      eyebrow: "Partner Program Manager · ByteDance Trust & Safety",
+      eyebrow: "CX Project Manager · Cisco AI & Tech Solution",
       ctaProjects: "View Eccentric Lab",
       statExp: "Total Experience",
       statLocation: "Location",
@@ -55,7 +55,7 @@ const I18N = {
       liveAvailable: " · Live Demo",
     },
     footer: {
-      tagline: "Partner Program Manager @ ByteDance | Trust & Safety",
+      tagline: "CX Project Manager (AI & Tech Solution) @ Cisco",
       copy: "© 2026 Wonbin Shim. All rights reserved.",
     },
     labs: {
@@ -77,11 +77,11 @@ const I18N = {
     meta: {
       title: "Wonbin Shim | 포트폴리오",
       description:
-        "Wonbin Shim — ByteDance Partner Program Manager | Trust & Safety · Partner Programs · Platform/Search/AI-Data Support (APAC & Global)",
+        "Wonbin Shim — Cisco CX Project Manager (AI & Tech Solution) | 이전 ByteDance Partner Program Manager · Trust & Safety",
     },
     nav: { about: "소개", skills: "역량", featured: "대표", lab: "Eccentric Lab", experience: "경력", contact: "연락", menu: "메뉴 열기", language: "언어" },
     hero: {
-      eyebrow: "Partner Program Manager · ByteDance Trust & Safety",
+      eyebrow: "CX Project Manager · Cisco AI & Tech Solution",
       ctaProjects: "Eccentric Lab 보기",
       statExp: "총 경력",
       statLocation: "위치",
@@ -118,7 +118,7 @@ const I18N = {
       carouselNext: "다음 프로젝트",
     },
     projects: { all: "전체", github: "GitHub ↗", liveDemo: "Live Demo ↗", repoLink: "GitHub에서 보기", liveAvailable: " · Live Demo" },
-    footer: { tagline: "ByteDance Partner Program Manager | Trust & Safety", copy: "© 2026 Wonbin Shim. All rights reserved." },
+    footer: { tagline: "Cisco CX Project Manager (AI & Tech Solution)", copy: "© 2026 Wonbin Shim. All rights reserved." },
     labs: {
       production: { name: "Production Lab", tagline: "출시된 에이전트 플랫폼, OS, 프로덕션 도구" },
       viral: { name: "Viral Lab", tagline: "문화, 게임, 타로, 여행 — 퍼지도록 만든 기발한 경험" },
@@ -126,8 +126,8 @@ const I18N = {
     },
     profile: {
       aboutParagraphs: [
-        "ByteDance, Google(Webhelp), Meta(Accenture)에서 대규모 플랫폼 운영을 구축·거버넌스한 8년 이상 경력의 Partner Program Manager.",
-        "현재 데이터 지원 및 Trust & Safety에 초점을 맞춘 글로벌 파트너 프로그램을 이끌며, 복잡하고 고위험인 운영을 회복력 있고 확장 가능한 프로그램으로 전환.",
+        "Cisco CX Project Manager (AI & Tech Solution). ByteDance, Google(Webhelp), Meta(Accenture)에서 대규모 플랫폼 운영을 구축·거버넌스한 10년 이상 경력.",
+        "현재 여러 어카운트의 복잡하고 고위험인 프로젝트·프로그램을 총괄. AI 어시스턴트와 프롬프트 엔지니어링으로 미팅 인텔리전스, 액션 트래킹, 상태 보고를 자동화하고 Cisco PMO 방식으로 딜리버리 리스크를 관리.",
         "프로그램 관리 외 AI 생태계를 깊이 학습 — CrewAI, Gradio, Streamlit로 로컬/서버리스 AI 앱을 개발하고 GitHub Actions로 워크플로우를 자동화. 기술 AI 혁신과 운영 우수성의 간극을 연결.",
       ],
       mission: "분산되고 고위험인 운영을 확장 가능하고 측정 가능하며 회복력 있는 글로벌 프로그램으로 전환.",
@@ -139,7 +139,7 @@ const I18N = {
         "APAC & 교차 지역 리더십",
         "프로세스 최적화 & 리스크 관리",
       ],
-      totalExperience: "8년+",
+      totalExperience: "10년 6개월",
       location: "WP. 쿠알라룸푸르, 말레이시아 연방 직할령",
       languages: ["한국어 — 원어민 또는 이중언어", "영어 — 전문 업무 수준"],
       education: [
@@ -152,11 +152,11 @@ const I18N = {
     meta: {
       title: "Wonbin Shim | 作品集",
       description:
-        "Wonbin Shim — ByteDance Partner Program Manager | Trust & Safety · Partner Programs · Platform/Search/AI-Data Support (APAC & Global)",
+        "Wonbin Shim — Cisco CX Project Manager (AI & Tech Solution) | 曾任 ByteDance Partner Program Manager · Trust & Safety",
     },
     nav: { about: "简介", skills: "技能", featured: "精选", lab: "Eccentric Lab", experience: "经历", contact: "联系", menu: "打开菜单", language: "语言" },
     hero: {
-      eyebrow: "Partner Program Manager · ByteDance Trust & Safety",
+      eyebrow: "CX Project Manager · Cisco AI & Tech Solution",
       ctaProjects: "查看 Eccentric Lab",
       statExp: "总经验",
       statLocation: "地点",
@@ -172,7 +172,7 @@ const I18N = {
       education: "教育", languages: "语言", keyStrengths: "核心优势", techFocus: "AI & 技术", mission: "使命", stackDetail: "技术栈", carouselPrev: "上一个项目", carouselNext: "下一个项目",
     },
     projects: { all: "全部", github: "GitHub ↗", liveDemo: "Live Demo ↗", repoLink: "在 GitHub 查看", liveAvailable: " · Live Demo" },
-    footer: { tagline: "ByteDance Partner Program Manager | Trust & Safety", copy: "© 2026 Wonbin Shim. All rights reserved." },
+    footer: { tagline: "Cisco CX Project Manager (AI & Tech Solution)", copy: "© 2026 Wonbin Shim. All rights reserved." },
     labs: {
       production: { name: "Production Lab", tagline: "已发布的智能体平台、OS 层与生产级工具" },
       viral: { name: "Viral Lab", tagline: "文化、游戏、塔罗、旅行 — 为传播而设计的奇特体验" },
@@ -180,8 +180,8 @@ const I18N = {
     },
     profile: {
       aboutParagraphs: [
-        "在 ByteDance、Google（Webhelp）、Meta（Accenture）拥有8年以上大规模平台运营构建与治理经验的 Partner Program Manager。",
-        "目前领导专注于数据支持和 Trust & Safety 的全球合作伙伴项目，将复杂、高风险的运营转化为有韧性、可扩展的项目。",
+        "Cisco CX Project Manager（AI & Tech Solution），在 ByteDance、Google（Webhelp）、Meta（Accenture）拥有10年以上大规模平台运营构建与治理经验。",
+        "目前负责多账户的复杂、高风险项目与项目集。使用 AI 助手与提示工程自动化会议纪要、行动项跟踪与状态汇报，并以 Cisco PMO 方法管理交付风险。",
         "除项目管理外，深入研究 AI 生态系统 — 使用 CrewAI、Gradio、Streamlit 开发本地/无服务器 AI 应用，通过 GitHub Actions 自动化工作流，连接 AI 技术创新与运营卓越。",
       ],
       mission: "将分散、高风险的运营转化为可扩展、可衡量、有韧性的全球项目。",
@@ -193,7 +193,7 @@ const I18N = {
         "APAC 与跨区域领导力",
         "流程优化与风险管理",
       ],
-      totalExperience: "8年+",
+      totalExperience: "10年6个月",
       location: "WP. 马来西亚吉隆坡联邦直辖区",
       languages: ["韩语 — 母语或双语", "英语 — 专业工作水平"],
       education: [
@@ -206,11 +206,11 @@ const I18N = {
     meta: {
       title: "Wonbin Shim | ポートフォリオ",
       description:
-        "Wonbin Shim — ByteDance Partner Program Manager | Trust & Safety · Partner Programs · Platform/Search/AI-Data Support (APAC & Global)",
+        "Wonbin Shim — Cisco CX Project Manager (AI & Tech Solution) | 前職 ByteDance Partner Program Manager · Trust & Safety",
     },
     nav: { about: "概要", skills: "スキル", featured: "注目", lab: "Eccentric Lab", experience: "経歴", contact: "連絡", menu: "メニューを開く", language: "言語" },
     hero: {
-      eyebrow: "Partner Program Manager · ByteDance Trust & Safety",
+      eyebrow: "CX Project Manager · Cisco AI & Tech Solution",
       ctaProjects: "Eccentric Lab を見る",
       statExp: "総経験",
       statLocation: "所在地",
@@ -226,7 +226,7 @@ const I18N = {
       education: "学歴", languages: "言語", keyStrengths: "コア強み", techFocus: "AI & 技術", mission: "ミッション", stackDetail: "技術スタック", carouselPrev: "前のプロジェクト", carouselNext: "次のプロジェクト",
     },
     projects: { all: "すべて", github: "GitHub ↗", liveDemo: "Live Demo ↗", repoLink: "GitHubで見る", liveAvailable: " · Live Demo" },
-    footer: { tagline: "ByteDance Partner Program Manager | Trust & Safety", copy: "© 2026 Wonbin Shim. All rights reserved." },
+    footer: { tagline: "Cisco CX Project Manager (AI & Tech Solution)", copy: "© 2026 Wonbin Shim. All rights reserved." },
     labs: {
       production: { name: "Production Lab", tagline: "出荷済みエージェントプラットフォーム、OS、本番ツール" },
       viral: { name: "Viral Lab", tagline: "文化、ゲーム、タロット、旅行 — 拡散を狙ったエキセントリックな体験" },
@@ -234,8 +234,8 @@ const I18N = {
     },
     profile: {
       aboutParagraphs: [
-        "ByteDance、Google（Webhelp）、Meta（Accenture）で大規模プラットフォーム運用を構築・ガバナンスしてきた8年以上の経験を持つ Partner Program Manager。",
-        "現在、データサポートと Trust & Safety に焦点を当てたグローバルパートナープログラムをリードし、複雑で高リスクな運用を回復力のあるスケーラブルなプログラムに変換。",
+        "Cisco の CX Project Manager（AI & Tech Solution）。ByteDance、Google（Webhelp）、Meta（Accenture）で大規模プラットフォーム運用を構築・ガバナンスしてきた10年以上の経験。",
+        "現在、複数アカウントにわたる複雑で高リスクなプロジェクト／プログラムを統括。AI アシスタントとプロンプトエンジニアリングで会議インテリジェンス、アクション追跡、ステータス報告を自動化し、Cisco PMO の手法でデリバリーリスクを管理。",
         "プログラム管理に加え、CrewAI、Gradio、Streamlit でローカル/サーバーレス AI アプリを開発し、GitHub Actions でワークフローを自動化。AI 技術革新と運用卓越性を橋渡し。",
       ],
       mission: "分散した高リスク運用を、スケーラブルで測定可能かつ回復力のあるグローバルプログラムに変換。",
@@ -247,7 +247,7 @@ const I18N = {
         "APAC & クロスリージョンリーダーシップ",
         "プロセス最適化 & リスク管理",
       ],
-      totalExperience: "8年+",
+      totalExperience: "10年6ヶ月",
       location: "WP. マレーシア・クアラルンプール連邦直轄領",
       languages: ["韓国語 — ネイティブまたはバイリンガル", "英語 — プロフェッショナル業務レベル"],
       education: [
@@ -261,6 +261,12 @@ const I18N = {
 /* Experience translations */
 const COMPANIES_I18N = {
   ko: {
+    cisco: {
+      industry: "네트워킹 · 사이버보안 · AI",
+      summary:
+        "AI 시대에 조직의 연결과 보안을 이끄는 글로벌 테크 기업. 네트워킹, 보안, 협업 플랫폼을 전 세계에 제공.",
+      meta: "직원 8만+ · 1984년 설립 · 미국 산호세",
+    },
     bytedance: {
       industry: "소프트웨어 · 인터넷",
       summary:
@@ -286,6 +292,11 @@ const COMPANIES_I18N = {
     },
   },
   zh: {
+    cisco: {
+      industry: "网络 · 网络安全 · AI",
+      summary: "在 AI 时代连接并保护组织的全球科技领导者，提供网络、安全与协作平台。",
+      meta: "8万+ 员工 · 1984 年成立 · 美国圣何塞",
+    },
     bytedance: {
       industry: "软件 · 互联网",
       summary: "TikTok 与抖音背后的全球科技公司，在 68+ 国家构建激发创造力、丰富生活的平台。",
@@ -308,6 +319,12 @@ const COMPANIES_I18N = {
     },
   },
   ja: {
+    cisco: {
+      industry: "ネットワーキング · サイバーセキュリティ · AI",
+      summary:
+        "AI 時代に組織の接続と保護を担うグローバルテック企業。ネットワーキング、セキュリティ、コラボレーション基盤を世界に提供。",
+      meta: "従業員 8万+ · 1984年設立 · 米国サンノゼ",
+    },
     bytedance: {
       industry: "ソフトウェア · インターネット",
       summary:
@@ -345,6 +362,13 @@ function getCompany(companyId, lang) {
 const EXPERIENCE_I18N = {
   ko: [
     { highlights: [
+      "여러 어카운트의 복잡하고 고위험인 프로젝트·프로그램을 총괄하며 글로벌 목표와 장기 고객 성공에 맞춤.",
+      "대규모 인프라 프로젝트를 관리하고, 사업부·기술 영역·글로벌 시어터를 넘나드는 크로스펑셔널 팀으로 구조적 딜리버리 이슈를 해결.",
+      "AI 어시스턴트와 프롬프트 엔지니어링으로 미팅 인텔리전스, 액션 아이템 트래킹, 상태 보고 등 일상 PM 업무를 자동화.",
+      "Digitized Delivery와 AI 인사이트로 프로젝트 라이프사이클을 관리하고, 일정에 영향을 주기 전에 리스크를 완화.",
+      "Cisco PMO 프레임워크 아래 차세대 프로젝트 관리 방법론을 정의하고, 혁신과 AI 활용 문화를 구축.",
+    ]},
+    { highlights: [
       "지정 Line of Business의 글로벌 파트너 프로그램 총괄 — 지역별 운영 우수성, 성과 거버넌스, 확장 가능한 실행 추진.",
       "Policy, Product, Regional Ops 등 내부 이해관계자 및 외부 파트너와의 크로스펑셔널 협업 주도.",
       "글로벌 프로그램 프레임워크, KPI, 에스컬레이션 모델, 리스크 통제 설계 및 최적화.",
@@ -379,6 +403,13 @@ const EXPERIENCE_I18N = {
   ],
   zh: [
     { highlights: [
+      "统筹多个账户的复杂、高风险项目与项目集，对齐全球业务目标与长期客户成功。",
+      "管理大型基础设施项目，并领导跨职能团队解决跨业务单元、技术领域和全球区域的系统性交付问题。",
+      "使用 AI 助手与提示工程自动化会议纪要、行动项跟踪和状态汇报等日常项目管理任务。",
+      "运用 Digitized Delivery 与 AI 洞察主动管理项目生命周期，在影响进度前识别并缓解风险。",
+      "在 Cisco PMO 框架下定义下一代项目管理方法，推动创新与 AI 素养文化。",
+    ]},
+    { highlights: [
       "负责指定业务线的全球合作伙伴项目，推动跨区域运营卓越、绩效治理和可扩展执行。",
       "与内部利益相关者（Policy、Product、Regional Ops）和外部合作伙伴进行跨职能协作。",
       "设计并优化全球项目框架、KPI、升级模型和风险控制。",
@@ -412,6 +443,13 @@ const EXPERIENCE_I18N = {
     ]},
   ],
   ja: [
+    { highlights: [
+      "複数アカウントにわたる複雑で高リスクなプロジェクト／プログラムを統括し、グローバル目標と長期的な顧客成功に整合。",
+      "大規模インフラ案件を管理し、事業部・技術領域・グローバルシアターを横断するクロスファンクショナルチームで構造的なデリバリー課題を解決。",
+      "AI アシスタントとプロンプトエンジニアリングで会議インテリジェンス、アクション追跡、ステータス報告などの日常 PM 業務を自動化。",
+      "Digitized Delivery と AI インサイトでプロジェクトライフサイクルを管理し、スケジュール影響前にリスクを緩和。",
+      "Cisco PMO フレームワークのもと次世代プロジェクト管理手法を定義し、イノベーションと AI 活用文化を醸成。",
+    ]},
     { highlights: [
       "指定 Line of Business のグローバルパートナープログラムを統括 — 地域横断の運用卓越性、パフォーマンスガバナンス、スケーラブルな実行を推進。",
       "Policy、Product、Regional Ops 等の内部ステークホルダーおよび外部パートナーとのクロスファンクショナル協力をリード。",

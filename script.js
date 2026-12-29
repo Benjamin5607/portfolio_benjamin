@@ -25,13 +25,11 @@ function renderLangSwitcher() {
       `<button type="button" class="lang-btn${lang === currentLang ? " active" : ""}" data-lang="${lang}" aria-pressed="${lang === currentLang}">${LANG_LABELS[lang]}</button>`
   ).join("");
 
-  ["langSwitcher", "langSwitcherMobile"].forEach((id) => {
-    const switcher = document.getElementById(id);
-    if (!switcher) return;
-    switcher.innerHTML = html;
-    switcher.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
-    });
+  const switcher = document.getElementById("langSwitcher");
+  if (!switcher) return;
+  switcher.innerHTML = html;
+  switcher.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
   });
 }
 

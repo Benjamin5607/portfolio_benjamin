@@ -2,9 +2,9 @@
 const LINKEDIN_EN = {
   name: "Wonbin Shim",
   headline:
-    "Partner Program Manager @ ByteDance | Trust & Safety · Partner Programs · Platform/Search/AI-Data Support (APAC & Global)",
+    "CX Project Manager (AI & Tech Solution) @ Cisco | Previously Partner Program Manager @ ByteDance Trust & Safety",
   location: "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-  totalExperience: "8+ years",
+  totalExperience: "10 years 6 months",
   linkedinUrl: "https://www.linkedin.com/in/wonbin-s-34191613b/",
   /* LinkedIn Contact info → Websites (order & labels match profile) */
   websiteLinks: [
@@ -13,8 +13,8 @@ const LINKEDIN_EN = {
     { label: "Zerro AI", url: "https://zerroai.space/", hero: false, footer: true },
   ],
   aboutParagraphs: [
-    "Partner Program Manager with 8+ years of experience in building and governing large-scale platform operations at ByteDance, Google (Webhelp), and Meta (Accenture).",
-    "Currently leading global partner programs focused on data support and Trust & Safety. Specializes in transforming complex, high-risk operations into resilient, scalable programs.",
+    "CX Project Manager (AI & Tech Solution) at Cisco, with 10+ years of experience building and governing large-scale platform operations at ByteDance, Google (Webhelp), and Meta (Accenture).",
+    "Currently overseeing complex, high-stakes projects across multiple accounts. Uses AI assistants and prompt engineering for meeting intelligence, action tracking, and status reporting, while applying Cisco PMO methods to delivery risk.",
     "Beyond program management, deeply studying the AI ecosystem — developing local/serverless AI applications using CrewAI, Gradio, and Streamlit, and automating workflows through GitHub Actions. Bridges the gap between technical AI innovation and operational excellence.",
   ],
   mission:
@@ -97,6 +97,16 @@ const LINKEDIN_EN = {
     { name: "Getting Started with Google Workspace", issuer: "Coursera / Google", issued: "Jun 2021" },
   ],
   companies: {
+    cisco: {
+      id: "cisco",
+      name: "Cisco",
+      domain: "cisco.com",
+      logo: "assets/logos/cisco.svg",
+      industry: "Networking · Cybersecurity · AI",
+      summary:
+        "Worldwide technology leader connecting and protecting organizations in the AI era. Builds AI-powered networking, security, and collaboration platforms used globally.",
+      meta: "80K+ employees · Founded 1984 · San Jose, United States",
+    },
     bytedance: {
       id: "bytedance",
       name: "ByteDance",
@@ -142,10 +152,23 @@ const LINKEDIN_EN = {
   },
   experience: [
     {
+      companyId: "cisco",
+      date: "Nov 2026 — Present",
+      title: "CX Project Manager (AI & Tech Solution)",
+      org: "Cisco · WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      highlights: [
+        "Oversee complex, high-stakes projects and programs across multiple accounts, aligning delivery with global business objectives and long-term customer success.",
+        "Manage large infrastructure projects and lead cross-functional teams to resolve systemic delivery issues across business units, technology areas, and global theatres.",
+        "Leverage AI assistants and prompt engineering to automate project management work, including meeting intelligence, action-item tracking, and status reporting.",
+        "Use Digitized Delivery and AI-driven insights to manage project lifecycles and mitigate risks before they affect timelines.",
+        "Define next-generation project management methods under Cisco's PMO framework, building a culture of innovation and AI fluency.",
+      ],
+    },
+    {
       companyId: "bytedance",
-      date: "Mar 2023 — Present",
+      date: "Mar 2023 — Aug 2026",
       title: "Partner Program Manager / Trust&Safety",
-      org: "ByteDance · WP. Kuala Lumpur",
+      org: "ByteDance · WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
       highlights: [
         "Own global partner programs for a designated Line of Business, driving operational excellence, performance governance, and scalable execution across regions.",
         "Lead cross-functional collaboration with internal stakeholders (Policy, Product, Regional Ops) and external partners.",
